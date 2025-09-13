@@ -6,5 +6,26 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-  title = 'meu-projeto-angular';
+  desabilitaBotao = false;
+
+  cardList = [
+    {
+      planType: 'Pro',
+      planPrice: 29.90,
+      cardStyle: 'green' as 'green'
+    },
+    {
+      planType: 'Plus',
+      planPrice: 49.90,
+      cardStyle: 'blue' as 'blue'
+    }
+  ]
+
+  handleClick() {
+    alert('Botão clicado!');
+  }
+
+  onButtonClicked() {
+    alert('Inscrito com sucesso!');
+  }
 }

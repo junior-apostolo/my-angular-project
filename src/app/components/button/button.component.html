@@ -1,0 +1,12 @@
+<button
+  class="button"
+  [class]="{
+    'button--primary': buttonStyle === 'primary',
+    'button--secondary': buttonStyle === 'secondary',
+  }"
+  (click)="onButtonClick()"
+  [disabled]="isDisabled"
+  [attr.aria-disabled]="isDisabled"
+>
+{{buttonText}}
+</button>
